@@ -1,8 +1,11 @@
 {
-  "name": "pgpt-mcp-server",
+  "name": "@iflow-mcp/fujitsu-ai-pgpt-mcp-server",
   "version": "2.1.0",
   "description": "PrivateGPT MCP Server",
   "main": "dist/index.js",
+  "bin": {
+    "iflow-mcp_fujitsu-ai-pgpt-mcp-server": "dist/index.js"
+  },
   "type": "module",
   "scripts": {
     "build": "tsc && node -e \"require('fs').chmodSync('dist/index.js', '755')\"",
